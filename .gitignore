@@ -1,0 +1,14 @@
+/.verification/
+/out/
+**/target/
+
+# Local Tomcat installation and deployed applications
+/apache-tomcat-*/
+
+# Local IDE configuration
+.idea/
+*.iml
+
+# Compiled classes and runtime logs
+*.class
+*.log
